@@ -6,9 +6,9 @@ public class Arrayrevers {
     public static int[] revs(int a[]) {
         int n = a.length;
         int rev[] = new int[n];
-        int j = 0;
-        for (int i = n - 1; i >= 0; i--) {
-            rev[j] = a[i];
+        int j=0;
+        for (int i=n-1;i>=0;i--) {
+            rev[j]=a[i];
             j++;
         }
         return rev;
