@@ -1,12 +1,20 @@
 
 
 import java.util.ArrayList;
-import java.util.Arrays;
+import java.util.LinkedHashSet;
+import java.util.List;
+import java.util.Set;
 
 public class Removeduplicatenumber {
     public static void main(String[] args) {
         int arr[] = {3, 1, 3, 2, 1};
-        System.out.println(Arrays.toString(logic1(arr)));
+        List<Integer> li=new ArrayList<>();
+        for(int num:arr){
+            li.add(num);
+        }
+        Set<Integer> set1=new LinkedHashSet<>(li);
+        System.out.println(set1);
+        // System.out.println(Arrays.toString(logic1(arr)));
 
     }
 
